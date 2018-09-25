@@ -41,7 +41,7 @@ The relative path or URL to the item. This can be a local asset (something uploa
 The name to display for the link.
 
 #### `icon`
-
+[Material Icons](https://material.io/tools/icons/?style=baseline) symbol. Commonly used ones are `save_alt`, `link`, and `videocam`.
 
 
 ## Sections
