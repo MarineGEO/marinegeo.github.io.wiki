@@ -1,4 +1,3 @@
-# Modules
 Modules are the base unit for organizing protocols on MarineGEO.github.io. A module should be a self contained page that packages up all of the relevant info about a project, experiment or a protocol. The following sections detail the information that needs to be included in each of the module pages.
 
 # Creating a new module
