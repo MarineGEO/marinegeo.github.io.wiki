@@ -76,3 +76,17 @@ blah blah blah
 ```
 
 ![example group page](img/example-module-group.png)
+
+
+## Adding Link to the Navbar
+In `_config`, add the new group as a new bullet under the habitat in navbar-links. The YAML key will be the text that show up as the link and the value should be the path to the module group. The path to the module group can either be the html extension ("segrass.html") or the path with out the extension ("segrass"). Providing the path to the markdown page itself does not work correctly.  
+
+```
+# List of links in the navigation bar
+navbar-links:
+  Home: ""
+  Habitats:
+    - All: "modules.html"
+    - Seagrass: seagrass
+    - Name: "example.html"
+```
