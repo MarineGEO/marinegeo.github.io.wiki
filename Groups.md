@@ -8,7 +8,7 @@ Groups are defined in the `_module-groups` jekyll collection. Each group is a ma
 
 **Note**: jekyll does not render items in the jekyll collection that begin with an underscore (`_`). During development several habitat module group pages were created and then renamed with an underscore so they would no appear on the live website.
 
-When creating a new module group, it is also recommended to create an asset folder using the same name. The folder should be created under `assets/` and used to save any embedded images or documents to use in the quick start box.
+When creating a new module group, it is also recommended to create an asset folder using the same name. The folder should be created under `assets/` and used to save any embedded images or document links.
 
 ## Page configuration
 
@@ -27,11 +27,15 @@ Subtitle will be rendered in a slightly smaller font below the page title.
 #### `modules` (required)
 List of module paths to associate with this group. Modules are split into two groups: core and recommended. Each  path to the module should start with a forward slash `/` and should be relative to the base path such as `/modules/seagrass-density`. Additional module information used in the table such as title and essential ocean variable (eov) are pulled from the YAML parameters defined in respective module's markdown file.
 
-#### `editbutton` (optional)
+### `editbutton` (optional)
 Boolean: if `true` includes a button with a link to edit the page on github. Default is `false`.
 
-#### `links` (optional)
+![edit buttom](img/edit-button.png)
+
+#### quick start `links` (optional)
 Creates the quick start box on the page with links to resources and downloads. If no links are defined, then the box does not show up on the page. Quick start box can contain multiple links. Each link/resource should be it's own separate bullet with the `path`, `name`, and `icon` defined.
+
+![quick start box](img/quick-start-box.png)
 
 #### `path`
 The relative path or URL to the item. This can be a local asset (something uploaded to marinegeo.github.io) or a link to an external site. Local assets should be saved in the respective asset folder that matches the page filename. Local assets (any link in quick start without http/https) should be saved under `/assets{{page.url}}/{{link.path}}`.
