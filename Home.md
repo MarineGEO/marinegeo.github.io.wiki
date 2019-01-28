@@ -9,8 +9,8 @@ Instructions for adding and editing content on [marinegeo.github.io](https://mar
 
 The fundamental unit of the site is a module page (`_project-modules`). A module is a package that includes a protocol, a field data sheet, and an standardized excel data entry template built using the [MarinegeoTemplateBuilder python package](https://github.com/MarineGEO/MarineGEO-template-builder). Modules can be grouped together into a collection (`_module-groups`) based on characteristics such as habitat. A module can belong to more than one collection groups.
 
--[Modules](Modules)
--[Collection Groups](Groups)
+  - [Modules](Modules)
+  - [Collection Groups](Groups)
 
 ## Resources
 
