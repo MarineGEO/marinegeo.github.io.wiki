@@ -43,14 +43,7 @@ The name to display for the link.
 #### `icon`
 [Material Icons](https://material.io/tools/icons/?style=baseline) symbol. Commonly used ones are `save_alt`, `link`, and `videocam`.
 
-
-<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-
-<i class="material-icons" style="vertical-align: middle; padding-bottom: 5px;">save_alt</i>
-
-<i class="material-icons" style="vertical-align: middle; padding-bottom: 5px;">link</i>
-
-<i class="material-icons" style="vertical-align: middle; padding-bottom: 5px;">videocam</i>
+![material-icons](img/material-icons.png)
 
 ### `version` (optional)
 Optional "beta version" ribbon on the quick start box. If no version is provided then the default behavior is to add the beta ribbon. Setting the version parameter to `released` will remove the "beta" ribbon from the quick start box.

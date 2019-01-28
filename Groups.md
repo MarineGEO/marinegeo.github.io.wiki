@@ -42,6 +42,8 @@ The name to display for the link.
 #### `icon`
 [Material Icons](https://material.io/tools/icons/?style=baseline) symbol. Commonly used ones are `save_alt`, `link`, and `videocam`.
 
+![material-icons](img/material-icons.png)
+
 ### `version` (optional)
 Optional "beta version" ribbon on the quick start box. If no version is provided then the default behavior is to add the beta ribbon. Setting the version parameter to `released` will remove the "beta" ribbon from the quick start box.
 
@@ -52,23 +54,25 @@ Optional "beta version" ribbon on the quick start box. If no version is provided
 ```
 ---
 layout: group
-title: Seagrass Habitats
+title: Example title
+subtitle: example subtitle
 modules:
   core:
     - /modules/seagrass-density
     - /modules/seagrass-shoots
-    - /modules/squidpops-assay
   recommended:
     - /modules/fish-seines
     - /modules/seagrass-organic-matter
-    - /modules/seagrass-biomass
-    - /modules/seagrass-epifauna
 editbutton: true
 version: released
 links:
-  - path: MarineGEO_Seagrass-Habitats_Protocol_v0.1.0.pdf
-    name: Seagrass Habitats Survey Design
+  - path: ExampleAssest.pdf
+    name: Example File to Download
     icon: save_alt
 ---
 
+# Markdown content here
+blah blah blah
 ```
+
+![example group page](img/example-module-group.png)
