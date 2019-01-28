@@ -2,9 +2,9 @@
 1. Create account on github.com
 2. Join the marinegeo github group
 
-## Creating a new module
+## Creating a new page
 
-To create a new module using the github.com interface, navigate to `_project-modules` and select `Create New File`.
+To create a new page using the github.com interface, navigate to the appropriate folder and select `Create New File`.
 
 ![create file on github](img/new-module-create-file.png)
 
@@ -17,7 +17,7 @@ Save the work by committing the changes. Write a descriptive comment in the comm
 View the new page
 ![commit](img/new-module-output.png)
 
-## Delete module page
+## Delete a page
 
 To delete a module page, navigate to the markdown file in the github.com interface. Select the "Delete This File" icon - the small trash can.
 
