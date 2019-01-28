@@ -1,3 +1,5 @@
-## Create account on github.com
+## Github Setup
+1. Create account on github.com
+1. Join the marinegeo github group (request access from @andybell)
 
-## Join the marinegeo github organization group
+##
