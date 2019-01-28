@@ -16,3 +16,12 @@ Save the work by committing the changes. Write a descriptive comment in the comm
 
 View the new page
 ![commit](img/new-module-output.png)
+
+## Delete module page
+
+To delete a module page, navigate to the markdown file in the github.com interface. Select the "Delete This File" icon - it is the small trash can.
+
+![delete page](img/delete-page.png)
+
+Commit the changes to confirm that you want to get ride of the page. Write a descriptive comment in the commit message.
+![commit](img/delete-commit.png)
