@@ -91,6 +91,6 @@ navbar-links:
   Home: ""
   Habitats:
     - All: "modules.html"
-    - Seagrass: seagrass
+    - Seagrass: "seagrass.html"
     - Name: "example.html"
 ```
