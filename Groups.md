@@ -83,7 +83,7 @@ blah blah blah
 
 
 ## Adding Link to the Navbar
-In `_config`, add the new group as a new bullet under the habitat in navbar-links. The YAML key will be the text that show up as the link and the value should be the path to the module group. The path to the module group should include the html extension ("segrass.html").  
+In `_config.yml`, add the new group as a new bullet under the habitat in navbar-links. The YAML key will be the text that show up as the link and the value should be the path to the module group. The path to the module group should include the html extension ("segrass.html").  
 
 ```
 # List of links in the navigation bar
